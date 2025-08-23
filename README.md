@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi there 👋  
 
-<!--
-**CarlosQueirozBR/CarlosQueirozBR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Olá, sou Carlos Queiroz, um desenvolvedor apaixonado por tecnologia!
 
-Here are some ideas to get you started:
+Sou um aprendiz de programação, apaixonado por tecnologia e sempre em busca de aprender coisas novas. 🚀  
+Aqui é o espaço onde compartilho meus projetos, estudos e experimentos enquanto evoluo como dev.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Atualmente aprendendo **JavaScript, TypeScript e Git**  
+- 💡 Interesse em **desenvolvimento web, automação e open-source**  
+- 🤝 Aberto a trocar ideias e aprender com a comunidade  
+
+---
+
+### 🔗 Connect with me:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0E76A8)](https://linkedin.com/)  
+[![Instagram](https://img.shields.io/badge/Instagram-000?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/)  
+
+---
+
+### 🛠️ Languages and Tools:
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript)  
+![TypeScript](https://img.shields.io/badge/TypeScript-000?style=for-the-badge&logo=typescript)  
+![Node.js](https://img.shields.io/badge/Node.js-000?style=for-the-badge&logo=node.js)  
+![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git)  
+
+---
+
+### 📊 GitHub Stats:
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CarlosQueirozBR&show_icons=true&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosQueirozBR&layout=compact&theme=tokyonight)  
